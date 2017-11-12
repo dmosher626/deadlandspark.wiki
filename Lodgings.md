@@ -1,0 +1,1 @@
+Hotels and lodging locations and effects
